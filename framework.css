@@ -1,0 +1,485 @@
+/* Gloable Colors */
+:root {
+  --blue-color: #0075ff;
+  --blue-alt-color: #0d69d5;
+  --orange-color: #f59e0b;
+  --green-color: #22c55e;
+  --red-color: #f44336;
+  --grey-color: #888;
+}
+/* End Gloable Colors */
+/* Start Display */
+.flex {
+  display: flex;
+}
+.align-items-center {
+  align-items: center;
+}
+.justify-space-between {
+  justify-content: space-between;
+}
+.justify-center {
+  justify-content: center;
+}
+.flex-1 {
+  flex: 1;
+}
+.flex-2 {
+  flex: 2;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.flex-basis-50 {
+  flex-basis: calc(50% - 10px);
+}
+.flex-column {
+  flex-direction: column;
+}
+.grid {
+  display: grid;
+}
+.grid-450 {
+  grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
+}
+.grid-300 {
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+.grid-200 {
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+.gap-20 {
+  gap: 20px;
+}
+.d-block {
+  display: block;
+}
+/* On Mobile */
+@media (max-width: 767px) {
+  .block-mobile {
+    display: block;
+  }
+  .hide-mobile {
+    display: none;
+  }
+  .grid-450 {
+    grid-template-columns: minmax(200px, 1fr);
+  }
+}
+/* End Display */
+/* Start Position */
+.p-relative {
+  position: relative;
+}
+.p-absolute {
+  position: absolute;
+}
+.top-0 {
+  top: 0;
+}
+.top-10 {
+  top: 10px;
+}
+.top-20 {
+  top: 20px;
+}
+.right-20 {
+  right: 20px;
+}
+.right--16 {
+  right: -16px;
+}
+.right-0 {
+  right: 0;
+}
+.right-10 {
+  right: 10px;
+}
+.bottom-16 {
+  bottom: 16px;
+}
+.left-0 {
+  left: 0;
+}
+.left-5 {
+  left: 5px;
+}
+.left-10 {
+  left: 10px;
+}
+.left-20 {
+  left: 20px;
+}
+.bottom-0 {
+  bottom: 0;
+}
+
+/* Start Position */
+/* Start Padding and Margin */
+.p-0 {
+  padding: 0;
+}
+.p-5 {
+  padding: 5px;
+}
+.p-10 {
+  padding: 10px;
+}
+
+.p-3 {
+  padding: 3px;
+}
+.p-15 {
+  padding: 15px;
+}
+.p-20 {
+  padding: 20px;
+}
+.pt-15 {
+  padding-top: 15px;
+}
+.pt-20 {
+  padding-top: 20px;
+}
+.pr-10 {
+  padding-right: 10px;
+}
+
+.pb-0 {
+  padding-bottom: 0;
+}
+.pb-10 {
+  padding-bottom: 10px;
+}
+.pb-15 {
+  padding-bottom: 15px;
+}
+.pb-20 {
+  padding-bottom: 20px;
+}
+.pl-15 {
+  padding-left: 15px;
+}
+.pl-30 {
+  padding-left: 30px;
+}
+
+.m-0 {
+  margin: 0;
+}
+.m-auto {
+  margin: auto;
+}
+.m-20 {
+  margin: 20px;
+}
+.m-15 {
+  margin: 15px;
+}
+
+.mt-10 {
+  margin-top: 10px;
+}
+.mt-15 {
+  margin-top: 15px;
+}
+.mt-20 {
+  margin-top: 20px;
+}
+.mt-25 {
+  margin-top: 20px;
+}
+.mt-5 {
+  margin-top: 5px;
+}
+.mt--32 {
+  margin-top: -32px;
+}
+.mr-5 {
+  margin-right: 5px;
+}
+.mr-10 {
+  margin-right: 10px;
+}
+.mr-15 {
+  margin-right: 15px;
+}
+.mr-20 {
+  margin-right: 20px;
+}
+.mb-5 {
+  margin-bottom: 5px;
+}
+
+.mb-10 {
+  margin-bottom: 10px;
+}
+.mb-15 {
+  margin-bottom: 15px;
+}
+.mb-20 {
+  margin-bottom: 20px;
+}
+.mb--20 {
+  margin-bottom: -20px;
+}
+.mb-40 {
+  margin-bottom: 40px;
+}
+.mb-50 {
+  margin-bottom: 50px;
+}
+.ml-5 {
+  margin-left: 5px;
+}
+.ml-15 {
+  margin-left: 15px;
+}
+.ml-20 {
+  margin-left: 20px;
+}
+.ml-25 {
+  margin-left: 25px;
+}
+.ml-auto {
+  margin-left: auto;
+}
+/* End Padding and Margin */
+/* Start Color And Background-color */
+.color-black {
+  color: #000;
+}
+.color-grey {
+  color: var(--grey-color);
+}
+.color-blue {
+  color: var(--blue-color);
+}
+.color-orange {
+  color: var(--orange-color);
+}
+.color-green {
+  color: var(--green-color);
+}
+.bg-red {
+  background-color: var(--red-color);
+}
+
+.bg-white {
+  background-color: white;
+}
+.color-red {
+  color: var(--red-color);
+}
+.bg-like-white {
+  background-color: #f1f5f9;
+}
+.bg-eee {
+  background-color: #eee;
+}
+.bg-blue {
+  background-color: var(--blue-color);
+}
+.bg-orange {
+  background-color: var(--orange-color);
+}
+.bg-green {
+  background-color: var(--green-color);
+}
+.bg-grey {
+  background-color: var(--grey-color);
+}
+.bg-littel-blue {
+  background-color: rgb(0 117 255 / 20%);
+}
+.bg-littel-orange {
+  background-color: rgba(245, 158, 11, 20%);
+}
+.bg-littel-green {
+  background-color: rgba(34, 197, 94, 20%);
+}
+
+.color-white {
+  color: white;
+}
+
+/* End Color And Background-color */
+/* Start Width and Hight */
+.resize-none {
+  resize: none;
+}
+.width-fit {
+  width: fit-content;
+}
+.width-15 {
+  width: 15px;
+}
+.width-32 {
+  width: 32px;
+}
+.width-40 {
+  width: 40px;
+}
+.width-56 {
+  width: 56px;
+}
+.width-64 {
+  width: 64px;
+}
+.width-80 {
+  width: 80px;
+}
+.width-100 {
+  width: 100px;
+}
+.width-128 {
+  width: 128px;
+}
+.width-160 {
+  width: 160px;
+}
+
+.width-200 {
+  width: 200px;
+}
+.with-250 {
+  width: 250px;
+}
+.width-full {
+  width: 100%;
+}
+.height-6 {
+  height: 6px;
+}
+.height-15 {
+  height: 15px;
+}
+.height-40 {
+  height: 40px;
+}
+.height-80 {
+  height: 80px;
+}
+.height-100 {
+  height: 100px;
+}
+.height-150 {
+  height: 150px;
+}
+.height-200 {
+  height: 200px;
+}
+.height-full {
+  height: 100%;
+}
+.height-100vh {
+  min-height: 100vh;
+}
+/* End Width and Hight */
+/* Start Font */
+.txt-c {
+  text-align: center;
+}
+.fw-blod {
+  font-weight: bold;
+}
+.fs-13 {
+  font-size: 13px;
+}
+.fs-14 {
+  font-size: 14px;
+}
+.fs-15 {
+  font-size: 15px;
+}
+.fs-16 {
+  font-size: 16px;
+}
+.fs-25 {
+  font-size: 25px;
+}
+.fs-45 {
+  font-size: 45px;
+}
+@media (max-width: 767px) {
+  .txt-center-mobile {
+    text-align: center;
+  }
+}
+.txt-decoration-none {
+  text-decoration: none;
+}
+.font-size-14 {
+  font-size: 14px;
+}
+
+/* End Font */
+/* Start BoxShadow */
+.box-shadow {
+  box-shadow: 0 0 10px #ddd;
+}
+/* End BoxShadow */
+/* Start Border */
+.border-ccc {
+  border: 1px solid #ccc;
+}
+.border-fff-4 {
+  border: 4px solid #fff;
+}
+.border-eee {
+  border: 1px solid #eee;
+}
+.border-top-eee {
+  border-top: 1px solid #eee;
+}
+.border-bottom-eee {
+  border-bottom: 1px solid #eee;
+}
+.border-right-eee {
+  border-right: 1px solid #eee;
+}
+.border-left-eee {
+  border-left: 1px solid #eee;
+}
+.radius-6 {
+  border-radius: 6px;
+}
+.radius-10 {
+  border-radius: 10px;
+}
+.radius-50 {
+  border-radius: 50%;
+}
+.border-none {
+  border: none;
+}
+/* End Border */
+/* Start List Style */
+.ul-none {
+  list-style: none;
+}
+/* End List Style */
+/* Transition */
+.transition {
+  transition: 0.3s;
+}
+.overflow-hidden {
+  overflow: hidden;
+}
+.btn-shape {
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+.done {
+  opacity: 0.3;
+}
+.line-through {
+  text-decoration: line-through;
+}
+.line-height-1-6 {
+  line-height: 1.6;
+}
+.line-height-2 {
+  line-height: 2;
+}
+/* Transition */

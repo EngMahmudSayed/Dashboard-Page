@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Settings</title>
+  <!-- Font awsome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Framework -->
+  <link rel="stylesheet" href="framework.css" />
+  <!-- Style -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+  <div class="page flex height-100vh bg-like-white">
+    <aside class=" sidebar bg-white p-20 with-250 p-relative box-shadow m-0">
+      <h3 class="p-relative m-0 txt-c mb-50">Main Title</h3>
+      <ul class="ul-none p-0">
+        <li>
+          <a href="index.html"
+            class="font-size-14 flex align-items-center radius-6 p-10 color-black txt-decoration-none transition mb-5">
+            <i class="fa-regular fa-chart-bar fa-fw"></i> <span class="ml-5 hide-mobile">Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="settings.html"
+            class="active font-size-14 flex align-items-center radius-6 p-10 color-black txt-decoration-none  transition mb-5">
+            <i class="fa-solid fa-gear fa-fw"></i> <span class="ml-5 hide-mobile">Settings</span></a>
+        </li>
+        <li>
+          <a href="profile.html"
+            class="font-size-14 flex align-items-center radius-6 p-10 color-black txt-decoration-none  transition mb-5">
+            <i class="fa-regular fa-user fa-fw"></i> <span class="ml-5 hide-mobile">Profile</a>
+        </li>
+        <li>
+          <a href="projects.html"
+            class="font-size-14 flex align-items-center radius-6 p-10 color-black txt-decoration-none  transition mb-5"><i
+              class="fa-solid fa-diagram-project fa-fw"></i> <span class="ml-5 hide-mobile">Projects</span></a>
+        </li>
+        <li>
+          <a href="courses.html"
+            class="font-size-14 flex align-items-center radius-6 p-10 color-black txt-decoration-none  transition mb-5"><i
+              class="fa-solid fa-graduation-cap fa-fw"></i> <span class="ml-5 hide-mobile">Courses </span></a>
+        </li>
+        <li>
+          <a href="friends.html"
+            class="font-size-14 flex align-items-center radius-6 p-10 color-black txt-decoration-none  transition mb-5">
+            <i class="fa-regular fa-circle-user fa-fw"></i> <span class="ml-5 hide-mobile">Friends </span>
+          </a>
+        </li>
+        <li>
+          <a href="files.html"
+            class="font-size-14 flex align-items-center radius-6 p-10 color-black txt-decoration-none  transition mb-5">
+            <i class="fa-regular fa-file fa-fw"></i> <span class="ml-5 hide-mobile">Files</span>
+          </a>
+        </li>
+        <li>
+          <a href="plans.html"
+            class="font-size-14 flex align-items-center radius-6 p-10 color-black txt-decoration-none  transition mb-5">
+            <i class="fa-regular fa-credit-card fa-fw"></i> <span class="ml-5 hide-mobile">Plans</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+    <main class="width-full overflow-hidden">
+      <div class="header p-20 bg-white flex align-items-center justify-space-between m-0 ">
+        <div class="search p-relative ">
+          <input type="search" class="p-10 border-ccc radius-6 pl-30 ml-5 width-160  transition "
+            placeholder="Type A keyword">
+          <i class="fa-solid fa-magnifying-glass fa-fw color-grey p-absolute p-10 left-5"></i>
+        </div>
+        <div class="icons flex align-items-center">
+          <span class="notification p-relative">
+            <i class="fa-regular fa-bell fa-lg"></i>
+          </span>
+          <img src="imgs/avatar.png" alt="" class="width-32 ml-15" />
+        </div>
+      </div>
+      <h1 class="p-relative width-fit m-20 mb-40">Settings</h1>
+      <div class="settings-page grid gap-20 ml-20 mr-20 mb-20 grid-450">
+        <div class="site-control bg-white radius-10 p-20">
+          <h2 class="mt-0 mb-10">Site Control</h2>
+          <p class="color-grey fs-15 mb-20 mt-0">Control The Website If There Is Maintenance</p>
+          <div class="flex align-items-center justify-space-between mb-15">
+            <div>
+              <span>Website Control</span>
+              <p class="color-grey fs-13 mt-5">Open/Close Website And Type The Reason</p>
+            </div>
+            <div>
+              <label>
+                <input class="toggel-checkbox" type="checkbox" checked>
+                <div class="toggel-switch"></div>
+              </label>
+            </div>
+          </div>
+          <textarea class="p-10 border-ccc radius-10 width-full resize-none height-150"
+            placeholder="Close Message Content"></textarea>
+        </div>
+        <div class="general-info bg-white radius-10 p-20">
+          <h2 class="mt-0 mb-10">General Info</h2>
+          <p class="color-grey fs-15 mb-20 mt-0">General Information About Your Account</p>
+          <div class="mb-10">
+            <label for="fname" class="color-grey d-block mb-10 fs-14">First Name</label>
+            <input type="text" id="fname" placeholder="First Name" class="width-full p-10 fs-13 border-ccc radius-6">
+          </div>
+          <div class="mb-10">
+            <label for="lname" class="color-grey d-block mb-10 fs-14">Last Name</label>
+            <input type="text" id="lname" placeholder="Last Name" class="width-full p-10 fs-13 border-ccc radius-6">
+          </div>
+          <div class="mb-10">
+            <label for="email" class="color-grey d-block mb-10 fs-14">Email</label>
+            <input type="email" id="email" placeholder="Last Name" disabled class="p-10 fs-13 border-ccc radius-6 mr-10"
+              style="display: inline-flex; width: calc(100% - 80px); cursor: no-drop; background-color: #f0f4f8;">
+            <a href="#" class="color-blue fs-16 txt-decoration-none">Change</a>
+          </div>
+        </div>
+        <div class="security-info bg-white radius-10 p-20">
+            <h2 class="mt-0 mb-10">Security Info</h2>
+          <p class="color-grey fs-15 mb-20 mt-0">Security Information About Your Account</p>
+          <div class="flex justify-space-between align-items-center pt-15 pb-15  mb-10 border-bottom-eee">
+            <div>
+              <span>Password</span>
+              <p class="color-grey fs-13 mt-5">Last Change On 25/10/2021</p>
+            </div>
+            <a href="#" class="color-white fs-16 txt-decoration-none btn-shape bg-blue radius-6 p-10">Change</a>
+          </div>
+          <div class="flex justify-space-between align-items-center pt-15 pb-15 mb-10 border-bottom-eee">
+            <div>
+              <span>Two-Factor Authentication</span>
+              <p class="color-grey fs-13 mt-5">Enable/Disable The Feature</p>
+            </div>
+            <label>
+              <input class="toggel-checkbox" type="checkbox" checked>
+              <div class="toggel-switch"></div>
+            </label>
+          </div>
+          <div class="flex justify-space-between align-items-center pt-15 pb-15">
+            <div>
+              <span>Devices</span>
+              <p class="color-grey fs-13 mt-5">Check The Login Devices List</p>
+            </div>
+            <a href="#" class="color-black fs-16 txt-decoration-none btn-shape bg-eee radius-6 p-10">Devices</a>
+
+          </div>
+        </div>
+        <div class="social-info bg-white radius-10 p-20">
+          <h2 class="mt-0 mb-10">Social Info</h2>
+          <p class="color-grey fs-15 mb-20 mt-0">Social Media Information</p>
+            <div class="flex align-items-center justify-space-between mb-15">
+              <i class="fa-brands fa-twitter color-grey "></i>
+              <input type="text" name="" id="" placeholder="Twitter Username" class="width-full p-10 fs-13 radius-6">
+            </div>
+            <div class="flex align-items-center justify-space-between mb-15">
+              <i class="fa-brands fa-facebook-f color-grey "></i>
+              <input type="text" name="" id="" placeholder="Facebook Username" class="width-full p-10 fs-13 radius-6">
+            </div>
+            <div class="flex align-items-center justify-space-between mb-15">
+              <i class="fa-brands fa-linkedin color-grey "></i>
+              <input type="text" name="" id="" placeholder="Linkedin Username" class="width-full p-10 fs-13 radius-6">
+            </div>
+            <div class="flex align-items-center justify-space-between">
+              <i class="fa-brands fa-youtube color-grey "></i>
+              <input type="text" name="" id="" placeholder="Youtube Username" class="width-full p-10 fs-13 radius-6">
+            </div>
+        </div>
+        <div class="widgets-control bg-white radius-10 p-20">
+          <h2 class="mt-0 mb-10">Widgets Control</h2>
+          <p class="color-grey fs-15 mb-20 mt-0">Show/Hide Widgets</p>
+          <div class="flex align-items-center mb-15">
+            <input type="checkbox" name="" id="one">
+            <label for="one">Quick Draft</label>
+          </div>
+          <div class="flex align-items-center mb-15">
+            <input type="checkbox" name="" id="two">
+            <label for="two">Yearly Targets</label>
+          </div>
+          <div class="flex align-items-center mb-15">
+            <input type="checkbox" name="" id="three">
+            <label for="three">Tickets Statistics</label>
+          </div>
+          <div class="flex align-items-center mb-15">
+            <input type="checkbox" name="" id="four">
+            <label for="four">Latest News</label>
+          </div>
+          <div class="flex align-items-center mb-15">
+            <input type="checkbox" name="" id="five">
+            <label for="five">Latest Tasks</label>
+          </div>
+          <div class="flex align-items-center">
+            <input type="checkbox" name="" id="six">
+            <label for="six">Top Search Items</label>
+          </div>
+        </div>
+        <div class="backup-control bg-white radius-10 p-20">
+          <h2 class="mt-0 mb-10">Backup Manager</h2>
+          <p class="color-grey fs-15 mb-20 mt-0">Control Backup Time And Download</p>
+          <div class="date flex align-items-center mb-15">
+            <input type="radio" name="time" id="daily" checked>
+          <label for="daily">Daily</label>
+          </div>
+          <div class="date flex align-items-center mb-15">
+            <input type="radio" name="time" id="weekly">
+          <label for="weekly">Weekly</label>
+          </div>
+         <div class="date flex align-items-center mb-15">
+           <input type="radio" name="time" id="monthly">
+          <label for="monthly">Monthly</label>
+         </div>
+         <div class="servers flex align-items-center txt-c border-top-eee pt-15" >
+              <input type="radio" name="servers" id="server-one" />
+              <div class="server mb-15 radius-10 width-full ">
+                <label class="d-block  m-15" for="server-one">
+                  <i class="fa-solid fa-server d-block width-full mb-10"></i>
+                  Megaman
+                </label>
+              </div>
+              <input type="radio" name="servers" id="server-two" checked/>
+              <div class="server mb-15 radius-10 width-full">
+                <label class="d-block  m-15" for="server-two">
+                  <i class="fa-solid fa-server d-block width-full mb-10"></i>
+                  Zero
+                </label>
+              </div>
+              <input type="radio" name="servers" id="server-three" />
+              <div class="server mb-15 radius-10 width-full">
+                <label class="d-block  m-15" for="server-three">
+                  <i class="fa-solid fa-server d-block width-full mb-10"></i>
+                  Sigma
+                </label>
+              </div>
+         </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+
+</html>
